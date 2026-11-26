@@ -1,0 +1,11 @@
+Algorithm,Experiment,Alpha,Gamma,Epsilon,Min_Epsilon,Mean_Return,Mean_Drawdown,Score
+Q-Learning,Q1,0.04,0.90,0.30,0.03,,,
+Q-Learning,Q2,0.05,0.90,0.30,0.03,,,
+Q-Learning,Q3,0.08,0.92,0.33,0.03,,,
+Q-Learning,Q4,0.10,0.95,0.35,0.03,,,
+Q-Learning,Q5,0.12,0.97,0.40,0.05,,,
+SARSA,S1,0.04,0.90,0.30,0.03,,,
+SARSA,S2,0.05,0.90,0.30,0.03,,,
+SARSA,S3,0.08,0.92,0.33,0.03,,,
+SARSA,S4,0.10,0.95,0.35,0.03,,,
+SARSA,S5,0.12,0.97,0.40,0.05,,,

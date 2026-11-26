@@ -1,0 +1,6 @@
+Experiment,Window size,Exploration,Cumulative_Reward
+A,15,0.5,0.7038
+B,20,0.8,0.5198
+C,30,0.8,0.2372
+D,40,1,0.3101
+E,50,1.2,0.1829

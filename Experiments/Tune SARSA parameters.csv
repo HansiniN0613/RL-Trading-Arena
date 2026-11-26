@@ -1,0 +1,7 @@
+Tune SARSA parameters,,,,,,,
+Experiment,Alpha,Gamma,Initial epsilon,Minimum epsilon,Mean return,Mean max drawdown,Score
+S1,0.04,0.9,0.3,0.03,0.0333,0.0277,0.0194
+S2,0.05,0.9,0.3,0.03,0,0,0
+S3,0.08,0.92,0.33,0.03,0,0,0
+S4,0.1,0.95,0.35,0.03,0.0342,0.0263,0.0211
+S5,0.12,0.97,0.4,0.05,0,0,0
