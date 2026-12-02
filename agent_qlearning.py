@@ -9,10 +9,10 @@ class Agent(MDPAgent):
         self,
         n_states,
         n_actions,
-        alpha=0.12,
-        gamma=0.97,
-        epsilon=0.40,
-        min_epsilon=0.05,
+        alpha=0.05,
+        gamma=0.90,
+        epsilon=0.30,
+        min_epsilon=0.03,
         epsilon_decay=0.985
     ):
 

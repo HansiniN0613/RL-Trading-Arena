@@ -9,8 +9,8 @@ class Agent(BanditAgent):
     def __init__(
         self,
         n_arms,
-        window_size=50,
-        exploration=1.2
+        window_size=15,
+        exploration=0.5
     ):
         super().__init__(n_arms)
 

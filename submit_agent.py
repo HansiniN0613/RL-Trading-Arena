@@ -4,11 +4,11 @@ submit_agent.py
 Reads your agent file and submits it to the leaderboard server.
 
 Usage:
-    python3 submit_agent.py <agent_file.py> <student_id> <bandit|mdp> [server_url]
+    python3 submit_agent.py <agent_file.py> <IM/2021/081> <bandit|mdp> [server_url]
 
 Example:
-    python3 submit_agent.py agent.py alice bandit
-    python3 submit_agent.py agent.py alice mdp http://10.0.0.5:8000
+    python3 submit_agent.py agent.py IM/2021/081 bandit
+    python3 submit_agent.py agent.py IM/2021/081 mdp http://10.0.0.5:8000
 """
 import sys
 import json
@@ -17,7 +17,7 @@ import urllib.request
 
 def main():
     if len(sys.argv) < 4:
-        print("usage: python3 submit_agent.py <agent_file.py> <student_id> <bandit|mdp> [server_url]")
+        print("usage: python3 submit_agent.py <agent_file.py> <IM/2021/081> <bandit|mdp>")
         sys.exit(1)
 
     agent_path, student_id, phase = sys.argv[1], sys.argv[2], sys.argv[3]
